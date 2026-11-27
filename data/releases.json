@@ -12,6 +12,29 @@
   },
   "products": [
     {
+      "id": "ps-hub",
+      "name": "PS-Hub",
+      "kind": "photoshop-project-management",
+      "version": "0.1.148",
+      "supportedHosts": [
+        "Windows x64",
+        "Photoshop 24.0+"
+      ],
+      "description": "PSD 桌面稿库、Photoshop 组件和团队局域网看稿。",
+      "releaseRepository": "Homer79980/PS-Hub-Releases",
+      "releaseTag": "v0.1.148",
+      "releaseUrl": "https://github.com/Homer79980/PS-Hub-Releases/releases/tag/v0.1.148",
+      "assets": [
+        "PS-Hub-Desktop-Setup.exe",
+        "PS-Hub-FullKit-0.1.148.zip",
+        "PS-Hub-Guide-zh-CN.pdf",
+        "PS-Hub-Photoshop-0.1.148.ccx",
+        "PS-Hub-Practice.zip",
+        "PS-Hub-Server-win-x64.zip",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
       "id": "ps2ui",
       "name": "PS2UI",
       "kind": "photoshop-exporter",
