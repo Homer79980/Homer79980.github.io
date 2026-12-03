@@ -20,7 +20,7 @@
         "Windows x64",
         "Photoshop 24.0+"
       ],
-      "description": "PSD 桌面稿库、Photoshop 组件和团队局域网看稿。",
+      "description": "PS管理器桌面稿库、PS-Hub 插件和假蓝湖团队看稿。",
       "releaseRepository": "Homer79980/PS-Hub-Releases",
       "releaseTag": "v0.1.148",
       "releaseUrl": "https://github.com/Homer79980/PS-Hub-Releases/releases/tag/v0.1.148",
@@ -32,7 +32,18 @@
         "PS-Hub-Practice.zip",
         "PS-Hub-Server-win-x64.zip",
         "SHA256SUMS.txt"
-      ]
+      ],
+      "desktopServerDistribution": {
+        "date": "2026-12-03",
+        "baseUrl": "https://raw.githubusercontent.com/Homer79980/PS-Hub-Releases/0202ef979aa3f00ea847e9198553b1f044b35282/2026-12-03/",
+        "assets": [
+          "PS-Manager-Setup.exe",
+          "JiaLanHu-Server-win-x64.zip",
+          "PS-Hub-Artist-Guide-zh-CN.pdf",
+          "JiaLanHu-Deployment-zh-CN.pdf",
+          "SHA256SUMS.txt"
+        ]
+      }
     },
     {
       "id": "ps2ui",
